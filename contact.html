@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контакти та форма зворотного зв'язку">
+    <meta name="keywords" content="контакти, форма, відгук">
+    <meta name="author" content="Попович">
+    <title>Українська кухня — Контакти</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+
+    <!-- Навігаційне меню -->
+    <nav class="menu">
+        <a href="index.html">Головна</a>
+        <a href="recipes.html">Рецепти</a>
+        <a href="history.html">Історія</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contact.html">Контакти</a>
+    </nav>
+
+    <hr>
+
+    <h1>Контакти</h1>
+
+    <p class="intro">Маєте власний улюблений рецепт або хочете запропонувати страву для
+    сайту? Заповніть форму нижче — і ми обов'язково розглянемо вашу
+    пропозицію.</p>
+
+    <p>Також ви можете переглянути наші
+    <a href="recipes.html">рецепти</a> або повернутися на
+    <a href="index.html">головну сторінку</a>.</p>
+
+    <!-- Форма з усіма необхідними елементами -->
+    <div id="content">
+
+    <h2 id="form">Форма зворотного зв'язку</h2>
+
+    <form action="/action_page.php" method="get">
+
+        <!-- Текстове поле -->
+        <label for="fname">Ім'я:</label><br>
+        <input type="text" id="fname" name="fname" placeholder="Введіть ваше ім'я"><br><br>
+
+        <!-- Електронна пошта -->
+        <label for="email">Електронна пошта:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@student.uzhnu.edu.ua"><br><br>
+
+        <!-- Пароль -->
+        <label for="pwd">Пароль:</label><br>
+        <input type="password" id="pwd" name="pwd"><br><br>
+
+        <!-- Номер телефону -->
+        <label for="phone">Номер телефону:</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="+380 XX XXX XX XX"><br><br>
+
+        <!-- Вибір дати -->
+        <label for="visitdate">Дата, коли ви готували страву:</label><br>
+        <input type="date" id="visitdate" name="visitdate"><br><br>
+
+        <!-- Вибір кольору -->
+        <label for="favcolor">Улюблений колір оформлення сайту:</label><br>
+        <input type="color" id="favcolor" name="favcolor" value="#ffcc00"><br><br>
+
+        <!-- Радіокнопки -->
+        <p>Ваша улюблена категорія страв:</p>
+        <input type="radio" id="first" name="category" value="first">
+        <label for="first">Перші страви</label><br>
+        <input type="radio" id="main" name="category" value="main">
+        <label for="main">Другі страви</label><br>
+        <input type="radio" id="dessert" name="category" value="dessert">
+        <label for="dessert">Десерти</label><br><br>
+
+        <!-- Прапорці -->
+        <p>Які страви ви вже куштували?</p>
+        <input type="checkbox" id="c1" name="dishes" value="borshch" checked>
+        <label for="c1">Борщ</label><br>
+        <input type="checkbox" id="c2" name="dishes" value="varenyky">
+        <label for="c2">Вареники</label><br>
+        <input type="checkbox" id="c3" name="dishes" value="deruny">
+        <label for="c3">Деруни</label><br><br>
+
+        <!-- Список (select) -->
+        <label for="region">Оберіть ваш регіон:</label><br>
+        <select id="region" name="region">
+            <option value="zakarpattia">Закарпаття</option>
+            <option value="lviv">Львівщина</option>
+            <option value="poltava">Полтавщина</option>
+            <option value="kyiv">Київщина</option>
+            <option value="other">Інший</option>
+        </select><br><br>
+
+        <!-- Вибір файлу -->
+        <label for="myfile">Прикріпіть фото вашої страви:</label><br>
+        <input type="file" id="myfile" name="myfile"><br><br>
+
+        <!-- Текстова область -->
+        <label for="message">Ваш рецепт або відгук:</label><br>
+        <textarea id="message" name="message" rows="5" cols="40"
+                  placeholder="Опишіть ваш рецепт..."></textarea><br><br>
+
+        <!-- Кнопки відправлення та скидання -->
+        <input type="submit" value="Надіслати">
+        <input type="reset" value="Очистити форму">
+
+    </form>
+
+    <hr>
+
+    <h2>Де нас знайти</h2>
+
+    <!-- Айфрейм з картою -->
+    <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=22.28,48.60,22.32,48.63&layer=mapnik"
+            width="600" height="350" title="Карта Ужгорода"></iframe>
+
+    <p style="text-align: center; font-weight: bold;">Ужгород, Україна. Дивіться також сайт
+    <a href="https://www.uzhnu.edu.ua" target="_blank">УжНУ</a>.</p>
+
+    </div> <!-- кінець #content -->
+
+    <hr>
+
+    <p><a href="#form">↑ До форми</a></p>
+
+    <footer id="footer">
+        <p>Сайт створено в межах лабораторної роботи №3. Автор: Попович, 2026.</p>
+    </footer>
+
+</body>
+</html>
